@@ -1,4 +1,4 @@
-# めぐ / MEGODOG1110
+# めぐ / MEGUDOG
 
 TypeScript と React を使って、技術書の蔵書管理アプリや、単一HTMLで配布できる小さな業務ツールを作っています。
 
