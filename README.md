@@ -2,7 +2,7 @@
 
 本や映画で見つけたことばを残すアプリや、技術書の二重買いを防ぐ蔵書管理アプリを作っています。
 
-[ことばメモを開く](https://phrase-library-vert.vercel.app/) · [Stack Libraryを開く](https://stack-library.vercel.app/)
+<a href="https://phrase-library-vert.vercel.app/"><img src="https://phrase-library-vert.vercel.app/kotoba-mono-apple.png" width="28" height="28" alt="" align="absmiddle"> ことばメモを開く</a>　·　<a href="https://stack-library.vercel.app/"><img src="https://stack-library.vercel.app/icons/apple-touch-icon.png" width="28" height="28" alt="" align="absmiddle"> Stack Libraryを開く</a>
 
 ## 🚀 技術スタック
 
