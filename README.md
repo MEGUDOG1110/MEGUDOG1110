@@ -1,6 +1,8 @@
 # めぐ / MEGUDOG
 
-TypeScript と React を使って、フレーズを記録するアプリ、技術書の蔵書管理アプリ、単一HTMLで配布できる小さな業務ツールを作っています。
+本や映画で見つけたことばを残すアプリや、技術書の二重買いを防ぐ蔵書管理アプリを作っています。
+
+[ことばメモを開く](https://phrase-library-vert.vercel.app/) · [Stack Libraryを開く](https://stack-library.vercel.app/)
 
 ## 🚀 技術スタック
 
