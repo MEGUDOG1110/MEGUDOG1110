@@ -2,19 +2,9 @@
 
 TypeScript と React を使って、技術書の蔵書管理アプリや、単一HTMLで配布できる小さな業務ツールを作っています。
 
-## 技術スタック
+## 🚀 技術スタック
 
-**フロントエンド**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-23516A?style=flat-square&logo=react&logoColor=white) ![Next.js App Router](https://img.shields.io/badge/Next.js%20App%20Router-222222?style=flat-square&logo=nextdotjs&logoColor=white) ![CSS Modules](https://img.shields.io/badge/CSS%20Modules-514597?style=flat-square&logo=cssmodules&logoColor=white)
-
-**UI開発・ビルド**
-
-![Storybook](https://img.shields.io/badge/Storybook-A82455?style=flat-square&logo=storybook&logoColor=white) ![Vite+](https://img.shields.io/badge/Vite%2B-5849A6?style=flat-square&logo=vite&logoColor=white) ![Panda CSS](https://img.shields.io/badge/Panda%20CSS-80540C?style=flat-square&logo=pandacss&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-236582?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**データ・認証・デプロイ**
-
-![microCMS](https://img.shields.io/badge/microCMS-3E5096?style=flat-square) ![Auth.js（GitHub OAuth）](https://img.shields.io/badge/Auth.js%EF%BC%88GitHub%20OAuth%EF%BC%89-42464F?style=flat-square&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-222222?style=flat-square&logo=vercel&logoColor=white)
+![TypeScript、React、Next.js、CSS、Tailwind CSS、Vite、Node.js、pnpm、Figma、Vercel](https://skillicons.dev/icons?i=ts,react,nextjs,css,tailwind,vite,nodejs,pnpm,figma,vercel)
 
 ## プロジェクト
 
